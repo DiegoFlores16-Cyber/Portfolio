@@ -1,0 +1,138 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+    color: #ffffff;
+    background: linear-gradient(to right, #1B2A4A, #0D9488);
+}
+
+/* HEADER */
+header {
+    background: #1B2A4A;
+    padding: 15px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+/* EFECTO HOVER (subrayado animado) */
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #0D9488;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #0D9488;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* SECCIONES */
+section {
+    padding: 40px 20px; /* corregido el error de "40 px" */
+    max-width: 900px;
+    margin: 0 auto;
+    animation: fadeIn 1s ease;
+}
+
+/* TITULOS */
+h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #0D9488;
+    border-bottom: 2px solid #0D9488;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+/* IMAGEN */
+img {
+    max-width: 20%;
+    height: auto;
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+/* LISTAS */
+ul {
+    margin-left: 20px;
+}
+
+/* FOOTER */
+footer {
+    background: #1B2A4A;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* ANIMACIÓN FADE */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        display: block;
+        margin: 8px 0;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    section {
+        padding: 25px 15px;
+    }
+}
